@@ -1,3 +1,5 @@
+# API
+
 ## jqfy.compile(html, [opts])
 
 ### arguments: 
@@ -53,8 +55,8 @@ get in memory generated code with [umd][umd]
 
 remove in memory codes
 
-Example
--------
+# Example
+
 ```js
 var html = '<div class="text-success">jQfy</div>';
 html += '<script>console.log("jQfy");</script>';
