@@ -1,6 +1,6 @@
-# jqfy.compile(html, [opts])
+## jqfy.compile(html, [opts])
 
-## arguments: 
+### arguments: 
 
 * `html`: string
 * `opts`: object
@@ -25,19 +25,19 @@
 
 **opts.returnObject**: boolean, if true, return object and set output in `$` field of object. it will be useful sometimes
 
-## return
+### return
 
 code of generated function
 
-# jqfy.append(html, [opts])
+## jqfy.append(html, [opts])
 
 like compile, but save code in memory
 
-# jqfy.getCode([name],[opts])
+## jqfy.getCode([name],[opts])
 
 get in memory generated code with [umd][umd]
 
-## arguments
+### arguments
 
 * `name`: string, default `templates`. name for umd module
 * `opts`: object
@@ -49,7 +49,7 @@ get in memory generated code with [umd][umd]
 **opts.useShortcutFunctions**: boolean, if true, we generate some shortcut function and use them. If you are compiling many
  files, this option cause you got smaller file.
 
-# jqfy.flush()
+## jqfy.flush()
 
 remove in memory codes
 
